@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sdsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c16" />
+      <stop offset="100%" stop-color="#0b1122" />
+    </linearGradient>
+    <linearGradient id="gradAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="gradCyan2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="gradEmerald2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <marker id="sds-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+  </defs>
+
+  <style>
+    .pipe-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .pipe-desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10.5px; font-weight: 400; fill: #94a3b8; }
+    .pipe-badge { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 600; }
+  </style>
+
+  <!-- Background -->
+  <rect width="898" height="228" x="1" y="1" rx="12" fill="url(#sdsBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="28" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2" fill="#38bdf8">PRODUCTION PIPELINE : 16-LLM PARALLEL SDS INDEXATION AUTOMATION</text>
+  <text x="680" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399">● AWS LAMBDA · 76.5% EFFICIENCY</text>
+  <line x1="28" y1="44" x2="872" y2="44" stroke="#1e293b" stroke-width="1" />
+
+  <!-- STEP 1: Ingestion & OCR (x=28, w=180) -->
+  <g transform="translate(28, 58)">
+    <rect width="180" height="150" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+    <rect width="180" height="3" rx="1.5" fill="url(#gradCyan2)" />
+    <text x="14" y="24" class="pipe-title">1. Document Intake</text>
+    <text x="14" y="46" class="pipe-desc">1,000+ SDS Docs / Mo</text>
+    <text x="14" y="64" class="pipe-desc">Layout-aware OCR parsing</text>
+    <text x="14" y="82" class="pipe-desc">Section segmentation</text>
+    <rect x="14" y="106" width="152" height="24" rx="4" fill="#0369a1" fill-opacity="0.2" />
+    <text x="22" y="122" class="pipe-badge" fill="#38bdf8">Event-Driven Trigger</text>
+  </g>
+
+  <path d="M 216 133 L 238 133" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#sds-arrow)" />
+
+  <!-- STEP 2: 16-LLM Orchestration (x=246, w=220) -->
+  <g transform="translate(246, 58)">
+    <rect width="220" height="150" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.5" />
+    <rect width="220" height="3" rx="1.5" fill="url(#gradEmerald2)" />
+    <text x="14" y="24" class="pipe-title">2. 16 Specialized LLMs</text>
+    <text x="14" y="46" class="pipe-desc">Parallel asynchronous execution</text>
+    <text x="14" y="64" class="pipe-desc">• Hazard / GHS pictograms</text>
+    <text x="14" y="82" class="pipe-desc">• CAS Registry &amp; Composition</text>
+    <rect x="14" y="106" width="192" height="24" rx="4" fill="#047857" fill-opacity="0.2" />
+    <text x="22" y="122" class="pipe-badge" fill="#34d399">AWS Lambda Parallelism</text>
+  </g>
+
+  <path d="M 474 133 L 496 133" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#sds-arrow)" />
+
+  <!-- STEP 3: Deterministic QC & Rule Gates (x=504, w=200) -->
+  <g transform="translate(504, 58)">
+    <rect width="200" height="150" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+    <rect width="200" height="3" rx="1.5" fill="url(#gradAmber)" />
+    <text x="14" y="24" class="pipe-title">3. Deterministic QC Gate</text>
+    <text x="14" y="46" class="pipe-desc">Rule-based validation &amp; sanity</text>
+    <text x="14" y="64" class="pipe-desc">Client taxonomy mapping</text>
+    <text x="14" y="82" class="pipe-desc">Automated exclusion heuristics</text>
+    <rect x="14" y="106" width="172" height="24" rx="4" fill="#b45309" fill-opacity="0.2" />
+    <text x="22" y="122" class="pipe-badge" fill="#fbbf24">Zero Hallucination Filter</text>
+  </g>
+
+  <path d="M 712 133 L 734 133" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#sds-arrow)" />
+
+  <!-- STEP 4: Indexation & Impact (x=742, w=130) -->
+  <g transform="translate(742, 58)">
+    <rect width="130" height="150" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+    <rect width="130" height="3" rx="1.5" fill="url(#gradCyan2)" />
+    <text x="12" y="24" class="pipe-title">4. Output</text>
+    <text x="12" y="46" class="pipe-desc">Verified DB Index</text>
+    <text x="12" y="68" class="pipe-title" fill="#34d399" font-size="16">76.5%</text>
+    <text x="12" y="86" class="pipe-desc">Headcount cut</text>
+    <rect x="10" y="106" width="110" height="24" rx="4" fill="#0369a1" fill-opacity="0.2" />
+    <text x="16" y="122" class="pipe-badge" fill="#38bdf8">170 → 40 Roles</text>
+  </g>
+</svg>

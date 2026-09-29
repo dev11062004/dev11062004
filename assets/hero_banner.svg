@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14" />
+      <stop offset="50%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#0a101f" />
+    </linearGradient>
+    <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#00c6ff" />
+    </linearGradient>
+    <linearGradient id="emeraldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="badgeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(14, 165, 233, 0.15)" />
+      <stop offset="100%" stop-color="rgba(6, 182, 212, 0.05)" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4" />
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.6"/>
+      <circle cx="0" cy="0" r="1" fill="#38bdf8" fill-opacity="0.3" />
+    </pattern>
+  </defs>
+
+  <style>
+    .name-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 34px; font-weight: 800; letter-spacing: 3px; fill: #ffffff; }
+    .role-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 2px; fill: #38bdf8; text-transform: uppercase; }
+    .tagline-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 400; fill: #94a3b8; }
+    .badge-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; fill: #34d399; }
+    .metric-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.5px; fill: #64748b; text-transform: uppercase; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect width="898" height="238" x="1" y="1" rx="14" fill="url(#bgGradient)" stroke="url(#borderGlow)" stroke-width="1.5" />
+
+  <!-- Subtle Cyber Grid -->
+  <rect width="896" height="236" x="2" y="2" rx="13" fill="url(#grid)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="820" cy="40" r="120" fill="#0284c7" filter="blur(60px)" opacity="0.12" />
+  <circle cx="80" cy="200" r="100" fill="#10b981" filter="blur(60px)" opacity="0.08" />
+
+  <!-- Status Chip -->
+  <g transform="translate(42, 32)">
+    <rect width="215" height="26" rx="13" fill="url(#badgeBg)" stroke="#10b981" stroke-opacity="0.3" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="26" y="17" class="badge-text">AI SYSTEMS &amp; AUTOMATION</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="42" y="98" class="name-text">DEV DADHANIA</text>
+  <text x="42" y="128" class="role-text">AI Developer · Production LLM Systems · Automation · Computer Vision</text>
+  
+  <!-- Divider Line -->
+  <line x1="42" y1="148" x2="856" y2="148" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Tagline / Mission -->
+  <text x="42" y="180" class="tagline-text">Engineering reliable, end-to-end AI architectures combining agentic LLM orchestration,</text>
+  <text x="42" y="202" class="tagline-text">deterministic verification guardrails, real-time computer vision, and scalable cloud pipelines.</text>
+
+  <!-- Decorative Terminal Prompt Right Corner -->
+  <g transform="translate(710, 32)">
+    <rect width="148" height="68" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+    <circle cx="16" cy="16" r="3.5" fill="#ef4444" opacity="0.8"/>
+    <circle cx="28" cy="16" r="3.5" fill="#eab308" opacity="0.8"/>
+    <circle cx="40" cy="16" r="3.5" fill="#22c55e" opacity="0.8"/>
+    <text x="14" y="38" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#38bdf8">&gt; system.status</text>
+    <text x="14" y="54" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#10b981">● READY_FOR_PROD</text>
+  </g>
+</svg>
