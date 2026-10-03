@@ -20,7 +20,7 @@
 
 ---
 
-### 📊 Engineering Snapshot
+### Engineering Snapshot
 
 <div align="center">
   <img src="assets/metrics_cards.svg" alt="Engineering Snapshot & Key Verified Metrics" width="100%">
@@ -28,47 +28,47 @@
 
 ---
 
-### 👤 About & Technical Focus
+### About & Technical Focus
 
 I am an **AI Developer and Systems Engineer** focused on building production-grade AI architectures that turn complex operational workflows into deterministic, highly reliable software systems.
 
 My work centers on the intersection of **probabilistic AI (LLMs, Computer Vision, RAG)** and **deterministic system engineering (finite state machines, rule-based verification gates, zero-trust RBAC, and event-driven serverless backends)**. Rather than building isolated toy demos, I focus on systems with measurable operational ROI, strict validation guardrails, and automated regression testing.
 
-- 🔭 **Current Focus:** Enterprise agentic orchestration (LangGraph, FastMCP), hybrid retrieval pipelines (Dense Vector + BM25 Lexical + Reciprocal Rank Fusion), and deterministic runbook execution.
-- ⚡ **Production Experience:** AI Data Engineer Intern at **ProductSquads**, engineering AWS Lambda serverless document indexation pipelines orchestrating 16 specialized LLMs.
-- 🛠️ **Core Specializations:** Production LLM Workflows · Agentic Tool Execution · Computer Vision (YOLO/OpenCV) · Serverless Automation · Security & RBAC.
+- **Current Focus:** Enterprise agentic orchestration (LangGraph, FastMCP), hybrid retrieval pipelines (Dense Vector + BM25 Lexical + Reciprocal Rank Fusion), and deterministic runbook execution.
+- **Production Experience:** AI Data Engineer Intern at **ProductSquads**, engineering AWS Lambda serverless document indexation pipelines orchestrating 16 specialized LLMs.
+- **Core Specializations:** Production LLM Workflows · Agentic Tool Execution · Computer Vision (YOLO/OpenCV) · Serverless Automation · Security & RBAC.
 
 ---
 
-### 🛠️ Technical Stack
+### Technical Stack
 
 <table>
   <tr>
-    <td width="22%" valign="top"><strong>🧠 AI & Machine Learning</strong></td>
+    <td width="22%" valign="top"><strong>AI & Machine Learning</strong></td>
     <td width="78%">
       <code>Python</code> · <code>LLM Orchestration</code> · <code>Information Extraction</code> · <code>Computer Vision</code> · <code>YOLO</code> · <code>OpenCV</code> · <code>OCR Pipelines</code> · <code>LBPH Face Recognition</code> · <code>Scikit-learn</code>
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>⚙️ AI Systems & Agents</strong></td>
+    <td valign="top"><strong>AI Systems & Agents</strong></td>
     <td>
       <code>LangGraph (ReAct State Machines)</code> · <code>FastMCP (Model Context Protocol)</code> · <code>Hybrid RAG</code> · <code>BM25 Lexical Search</code> · <code>Reciprocal Rank Fusion (RRF)</code> · <code>ChromaDB / Vector Stores</code> · <code>RAGAS Benchmark Evaluation</code>
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>☁️ Cloud & Architecture</strong></td>
+    <td valign="top"><strong>Cloud & Architecture</strong></td>
     <td>
       <code>AWS Lambda (Serverless)</code> · <code>Event-Driven Architecture</code> · <code>Microservices</code> · <code>Docker</code> · <code>REST API Design</code> · <code>Zero-Trust RBAC</code> · <code>Human-in-the-Loop (HITL) Gates</code>
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>💾 Data & Storage</strong></td>
+    <td valign="top"><strong>Data & Storage</strong></td>
     <td>
       <code>SQL</code> · <code>MongoDB Atlas (State Checkpointing)</code> · <code>Document Ingestion Pipelines</code> · <code>Schema Validation</code> · <code>Dynamic Field Mapping</code> · <code>Data Cleaning & Sanitization</code>
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>🔧 Tooling & Quality</strong></td>
+    <td valign="top"><strong>Tooling & Quality</strong></td>
     <td>
       <code>Git</code> · <code>Pytest (Unit & Integration Suites)</code> · <code>Tkinter (Desktop GUIs)</code> · <code>Linux</code> · <code>CI/CD Workflows</code> · <code>Multithreading & AsyncIO</code>
     </td>
@@ -77,7 +77,7 @@ My work centers on the intersection of **probabilistic AI (LLMs, Computer Vision
 
 ---
 
-### 🌟 Featured Flagship Project
+### Featured Flagship Project
 
 <div align="center">
 
@@ -109,12 +109,12 @@ My work centers on the intersection of **probabilistic AI (LLMs, Computer Vision
 
 ---
 
-### 🚀 Other Engineering Projects
+### Other Engineering Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/dev11062004/AURA---Automated-User-Recognition-Attendance">🎭 AURA — Smart Attendance System</a></h4>
+      <h4><a href="https://github.com/dev11062004/AURA---Automated-User-Recognition-Attendance">AURA — Smart Attendance System</a></h4>
       <p><em>Real-Time Biometric Attendance & Analytics Control Plane</em></p>
       <p><code>Python</code> · <code>OpenCV</code> · <code>Haar Cascades</code> · <code>LBPH</code> · <code>Tkinter</code> · <code>pyttsx3</code></p>
       <ul>
@@ -125,7 +125,7 @@ My work centers on the intersection of **probabilistic AI (LLMs, Computer Vision
       <a href="https://github.com/dev11062004/AURA---Automated-User-Recognition-Attendance"><strong>View Repository →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Auto Farming Game Bot</h4>
+      <h4>Auto Farming Game Bot</h4>
       <p><em>Real-Time Computer Vision & Process Automation Engine</em></p>
       <p><code>Python</code> · <code>OpenCV</code> · <code>Multithreading</code> · <code>Template Matching</code> · <code>Async Event Dispatching</code></p>
       <ul>
@@ -140,7 +140,7 @@ My work centers on the intersection of **probabilistic AI (LLMs, Computer Vision
 
 ---
 
-### 💼 Professional Experience
+### Professional Experience
 
 ```
 2026 — Present
@@ -158,7 +158,7 @@ Enterprise Document Automation & Multi-LLM Orchestration
 
 ---
 
-### 💡 Engineering Principles
+### Engineering Principles
 
 ```
 1. Deterministic Guardrails Over Pure Generation
@@ -180,19 +180,19 @@ Enterprise Document Automation & Multi-LLM Orchestration
 
 ---
 
-### 📜 Certifications & Education
+### Certifications & Education
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎓 Verified Certifications</h4>
+      <h4>Verified Certifications</h4>
       <ul>
         <li><strong>AWS Certified Cloud Practitioner</strong><br><em>Amazon Web Services (AWS)</em></li>
         <li><strong>IBM Data Scientist Professional Certificate</strong><br><em>IBM</em></li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🏛️ Education</h4>
+      <h4>Education</h4>
       <ul>
         <li><strong>Bachelor of Technology (B.Tech) in Information Technology</strong><br><em>Final Year Student · Ahmedabad, India</em></li>
         <li><strong>Focus:</strong> Distributed Systems, Machine Learning, Data Structures, Software Engineering</li>
@@ -205,7 +205,7 @@ Enterprise Document Automation & Multi-LLM Orchestration
 
 <div align="center">
 
-### 🤝 Let's Build Useful AI Systems
+### Let's Build Useful AI Systems
 
 Looking for an AI engineer who understands both LLM architectures and production reliability?
 
