@@ -11,6 +11,8 @@
   &nbsp;
   <a href="https://github.com/dev11062004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   &nbsp;
+  <a href="https://ghfind.com/en/u/dev11062004?roasting=1"><img src="https://img.shields.io/badge/GHFind-Roast-7C3AED?style=for-the-badge" alt="GHFind Roast" /></a>
+  &nbsp;
   <a href="https://leetcode.com/u/dev11062004/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   &nbsp;
   <a href="mailto:dev886621@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
