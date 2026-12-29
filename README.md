@@ -20,14 +20,6 @@
 
 ---
 
-### Engineering Snapshot
-
-<div align="center">
-  <img src="assets/metrics_cards.svg" alt="Engineering Snapshot & Key Verified Metrics" width="100%">
-</div>
-
----
-
 <p align="center">
   <img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dev11062004&theme=github_dark" alt="Dev Dadhania's GitHub stats" />
   <img height="140" src="https://streak-stats.demolab.com/?user=dev11062004&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
@@ -36,6 +28,14 @@
     <img width="420" src="https://ghfind.com/api/card/mini/dev11062004?variant=strip&theme=dark" alt="dev11062004 on GHFind" />
   </a>
 </p>
+
+---
+
+### Engineering Snapshot
+
+<div align="center">
+  <img src="assets/metrics_cards.svg" alt="Engineering Snapshot & Key Verified Metrics" width="100%">
+</div>
 
 ---
 
